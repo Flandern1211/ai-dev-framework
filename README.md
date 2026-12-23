@@ -4,10 +4,10 @@
 
 ## 权威入口
 
-- [AGENTS.md](AGENTS.md)：操作边界、授权、安全、流程和完成判定。
+- [AGENTS.md](AGENTS.md)：操作边界、授权、安全、流程和完成判定。行为规则（授权、决定门、验证独立性、状态机）集中在 AGENTS.md。
 - [SPEC.md](SPEC.md)：当前基线、架构、契约、数据模型和稳定 AC。
 - [TASK.md](TASK.md)：任务状态、档位、依赖、提交和证据入口。
-- [project-conventions.md](project-conventions.md)：测试、凭据、Git、证据和工具细则。
+- [project-conventions.md](project-conventions.md)：测试、凭据、Git、证据和工具细则；运行决策包与部署执行见其第 8 节。
 
 文件权威与冲突处理见 [AGENTS.md 第 1.1 节](AGENTS.md#11-文件权威)。
 
