@@ -1,6 +1,6 @@
 # AI 开发通用操作规范
 
-本文件适用于仓库根目录及子目录，规定 Agent 的操作边界、默认流程和交付要求。产品基线见 [SPEC.md](SPEC.md)，文件权威见第 1.1 节，任务状态见 [TASK.md](TASK.md)，工程细则见 [project-conventions.md](project-conventions.md)。
+本文件适用于仓库根目录及子目录，规定 Agent 的操作边界、默认流程和交付要求。文件权威见第 1.1 节，任务状态见 [TASK.md](TASK.md)，工程细则见 [project-conventions.md](project-conventions.md)；本仓库是治理框架本身，无产品基线（见 [SPEC.md](SPEC.md) 占位说明）。
 
 ## 1. 指令与权威来源
 
@@ -14,7 +14,7 @@
 | 文件 | 唯一职责 |
 | --- | --- |
 | `AGENTS.md` | 授权、安全、默认流程和完成状态机。 |
-| `SPEC.md` | 当前 AC、架构、数据模型和系统设计。 |
+| `SPEC.md` | 产品项目的当前 AC、架构、数据模型和系统设计；本框架仓库中仅为占位说明。 |
 | `docs/PRD.md`（可选） | 产品意图、用户、场景、范围和成功指标。 |
 | OpenAPI/schema（可选） | API 机器可读形状；SPEC 只链接及补充失败、幂等、兼容约定。 |
 | `CHANGELOG.md` | 基线变更记录。 |
