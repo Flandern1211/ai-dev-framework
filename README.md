@@ -11,6 +11,8 @@
 
 文件权威与冲突处理见 [AGENTS.md 第 1.1 节](AGENTS.md#11-文件权威)。
 
+分层：`AGENTS.md` 是跨项目通用的行为规范，不随项目变化；`project-conventions.md` 由各项目按自身实际情况制定，项目间不通用，也不得削弱 `AGENTS.md` 的通用规则。
+
 ## 采用
 
 1. 将四个权威入口和 `CHANGELOG.md` 放入产品仓库根目录。
