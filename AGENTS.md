@@ -22,6 +22,9 @@
 | `project-conventions.md` | 测试、凭据、Git、证据和工具细则。 |
 | `tasks/` | 完整档任务级设计、计划与证据。 |
 | RUNBOOK（按需） | 已确认运行设计下的操作；沿用已有权威位置。 |
+| `CLAUDE.md` | 框架仓库自有：仅一行 `@AGENTS.md`，使 Claude Code 系 harness 自动注入本文件。 |
+| `templates/` | 框架仓库自有的产品项目模板：`SPEC.md`、`CHANGELOG.md`、`TASK-full.md`、`RUNBOOK.md`。 |
+| `examples/walkthrough.md` | 框架仓库自有的纸面走查示例（轻档/完整档案例、反面案例）；非权威正文。 |
 
 本框架仓库本身无产品基线，不含根目录 `SPEC.md` / `CHANGELOG.md`，只提供 `templates/` 下模板。
 
