@@ -1,6 +1,6 @@
 # AI 开发通用操作规范
 
-本文件适用于仓库根目录及子目录，规定 Agent 的操作边界、默认流程和交付要求。文件权威见第 1.1 节，任务状态见 [TASK.md](TASK.md)，工程细则见 [project-conventions.md](project-conventions.md)；产品基线与变更记录由采用本框架的项目按 `templates/` 模板建立。
+本文件是给 Agent（模型）的约束与指导，使其可以更好地开发：适用于仓库根目录及子目录，规定 Agent 的操作边界、默认流程和交付要求。文件权威见第 1.1 节，任务状态见 [TASK.md](TASK.md)，工程细则见 [project-conventions.md](project-conventions.md)；产品基线与变更记录由采用本框架的项目按 `templates/` 模板建立。
 
 ## 1. 指令与权威来源
 
@@ -19,7 +19,7 @@
 | OpenAPI/schema（可选） | API 机器可读形状；SPEC 只链接及补充失败、幂等、兼容约定。 |
 | `CHANGELOG.md` | 产品项目的基线变更记录（产品项目用 `templates/CHANGELOG.md` 建立）。 |
 | `TASK.md` | 当前状态、档位、依赖、提交和证据入口。 |
-| `project-conventions.md` | 测试、凭据、Git、证据和工具细则。 |
+| `project-conventions.md` | 工程细则：测试、凭据、Git、证据、工具与部署等操作约定；按项目实际情况与 owner 习惯制定。 |
 | `tasks/` | 完整档任务级设计、计划与证据。 |
 | RUNBOOK（按需） | 已确认运行设计下的操作；沿用已有权威位置。 |
 | `CLAUDE.md` | 框架仓库自有：仅一行 `@AGENTS.md`，使 Claude Code 系 harness 自动注入本文件。 |

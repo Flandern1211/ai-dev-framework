@@ -1,6 +1,6 @@
 # 工程与 Git 约定
 
-本文件维护构建、测试、凭据、证据、Git 和工具细则。操作边界见 [AGENTS.md](AGENTS.md)，任务状态见 [TASK.md](TASK.md)；产品项目的基线见其 SPEC.md（由产品项目用 [templates/SPEC.md](templates/SPEC.md) 建立）。
+本文件是工程细则，记录构建、测试、凭据、证据、Git、工具和部署的操作约定，按本项目实际情况与 owner 习惯制定。行为规则见 [AGENTS.md](AGENTS.md)，任务状态见 [TASK.md](TASK.md)；产品项目的基线见其 SPEC.md（由产品项目用 [templates/SPEC.md](templates/SPEC.md) 建立）。
 
 ## 1. 开发基线
 
