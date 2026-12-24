@@ -1,6 +1,6 @@
 # AI 开发通用操作规范
 
-本文件适用于仓库根目录及子目录，规定 Agent 的操作边界、默认流程和交付要求。文件权威见第 1.1 节，任务状态见 [TASK.md](TASK.md)，工程细则见 [project-conventions.md](project-conventions.md)；本仓库是治理框架本身，无产品基线（见 [SPEC.md](SPEC.md) 占位说明）。
+本文件适用于仓库根目录及子目录，规定 Agent 的操作边界、默认流程和交付要求。文件权威见第 1.1 节，任务状态见 [TASK.md](TASK.md)，工程细则见 [project-conventions.md](project-conventions.md)；产品基线与变更记录由采用本框架的项目按 `templates/` 模板建立。
 
 ## 1. 指令与权威来源
 
@@ -14,14 +14,16 @@
 | 文件 | 唯一职责 |
 | --- | --- |
 | `AGENTS.md` | 授权、安全、默认流程和完成状态机。 |
-| `SPEC.md` | 产品项目的当前 AC、架构、数据模型和系统设计；本框架仓库中仅为占位说明。 |
+| `SPEC.md` | 产品项目的当前产品基线、AC、架构、数据模型与系统设计（产品项目用 `templates/SPEC.md` 建立）。 |
 | `docs/PRD.md`（可选） | 产品意图、用户、场景、范围和成功指标。 |
 | OpenAPI/schema（可选） | API 机器可读形状；SPEC 只链接及补充失败、幂等、兼容约定。 |
-| `CHANGELOG.md` | 基线变更记录。 |
+| `CHANGELOG.md` | 产品项目的基线变更记录（产品项目用 `templates/CHANGELOG.md` 建立）。 |
 | `TASK.md` | 当前状态、档位、依赖、提交和证据入口。 |
 | `project-conventions.md` | 测试、凭据、Git、证据和工具细则。 |
 | `tasks/` | 完整档任务级设计、计划与证据。 |
 | RUNBOOK（按需） | 已确认运行设计下的操作；沿用已有权威位置。 |
+
+本框架仓库本身无产品基线，不含根目录 `SPEC.md` / `CHANGELOG.md`，只提供 `templates/` 下模板。
 
 同一主题只有一个权威正文。PRD 与 SPEC 冲突先修正；API 形状以契约文件为准。任务、手册和示例不得静默改变基线；基线变化更新 SPEC 与 CHANGELOG，不另建通用设计文档。
 
